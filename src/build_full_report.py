@@ -323,7 +323,8 @@ paragraph(
 
 # M6: CFO DECISION
 
-heading("6. CFO Decision")
+story.append(PageBreak())
+heading("6. CFO Memo")
 
 paragraph(
     "Recommendation: discontinue blanket free delivery "
@@ -343,6 +344,7 @@ paragraph(
 
 # M7: AI JUDGMENT
 
+story.append(PageBreak())
 heading("7. AI Judgment")
 
 ai_file = REPORTS / "AI_judgment.md"
